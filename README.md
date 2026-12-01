@@ -17,7 +17,7 @@ Aplicación backend desarrollada en **Laravel** y **PHP** para la gestión de un
 
 1. **Clonar el repositorio e ingresar al directorio del proyecto:**
    ```bash
-   git clone <URL_DEL_REPOSITORIO>
+   git clone https://github.com/veramarycela/biblioteca.git
    cd biblioteca
 
 2. **Instalar dependencias de PHP**:
